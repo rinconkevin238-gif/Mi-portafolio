@@ -1,0 +1,221 @@
+/* ====== ESTILOS GLOBALES ====== */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at top, #0d0d0d, #1a1a1a, #000000);
+  color: #f2f2f2;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ====== CABECERA Y NAV ====== */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(20, 20, 20, 0.9);
+  border-bottom: 2px solid #00ffe0;
+  z-index: 1000;
+}
+
+nav {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+nav .logo {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #00ffe0;
+  text-shadow: 0px 0px 10px #00ffe0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #00ffe0;
+  text-shadow: 0px 0px 5px #00ffe0;
+}
+
+/* ====== SECCIONES ====== */
+section {
+  min-height: 100vh;
+  padding: 8rem 2rem 4rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+h1, h2 {
+  font-family: 'Orbitron', sans-serif;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  letter-spacing: 2px;
+}
+
+h1 {
+  font-size: 3rem;
+  color: #00ffe0;
+  text-shadow: 0px 0px 15px #00ffe0;
+}
+
+h2 {
+  font-size: 2rem;
+  color: #ff00d4;
+  text-shadow: 0px 0px 10px #ff00d4;
+}
+
+p {
+  max-width: 800px;
+  margin: auto;
+  font-size: 1.1rem;
+  color: #d9d9d9;
+}
+
+/* ====== BOTONES ====== */
+.btn {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.8rem 2rem;
+  border: 2px solid #00ffe0;
+  color: #00ffe0;
+  font-weight: bold;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-radius: 30px;
+  transition: 0.3s ease;
+  box-shadow: 0px 0px 15px rgba(0, 255, 224, 0.3);
+}
+
+.btn:hover {
+  background: #00ffe0;
+  color: #000;
+  box-shadow: 0px 0px 20px #00ffe0;
+}
+
+/* ====== IMÁGENES ====== */
+.img-perfil {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  margin: 1.5rem 0;
+  border: 3px solid #00ffe0;
+  box-shadow: 0px 0px 20px #00ffe0;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.img-perfil:hover {
+  transform: scale(1.1);
+}
+
+/* ====== TARJETAS DE PROYECTOS Y TRABAJOS ====== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(0, 255, 224, 0.3);
+  border-radius: 20px;
+  padding: 2rem;
+  transition: 0.4s ease;
+  box-shadow: 0px 0px 20px rgba(0, 255, 224, 0.1);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  border-color: #ff00d4;
+  box-shadow: 0px 0px 25px rgba(255, 0, 212, 0.4);
+}
+
+.card h3 {
+  color: #00ffe0;
+  margin-bottom: 0.5rem;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #ccc;
+}
+
+/* ====== CONTACTO ====== */
+.contact-box {
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(0, 255, 224, 0.3);
+  border-radius: 15px;
+  padding: 2rem;
+  max-width: 500px;
+  margin: auto;
+  text-align: center;
+  box-shadow: 0px 0px 20px rgba(0, 255, 224, 0.2);
+}
+
+.contact-box a {
+  display: block;
+  margin: 1rem 0;
+  padding: 1rem;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.contact-whatsapp {
+  background: #25D366;
+  color: #fff;
+  box-shadow: 0px 0px 15px rgba(37, 211, 102, 0.5);
+}
+
+.contact-whatsapp:hover {
+  background: #1ebe5d;
+}
+
+.contact-email {
+  background: #ff00d4;
+  color: #fff;
+  box-shadow: 0px 0px 15px rgba(255, 0, 212, 0.5);
+}
+
+.contact-email:hover {
+  background: #d900af;
+}
+
+/* ====== FOOTER ====== */
+footer {
+  background: #0d0d0d;
+  text-align: center;
+  padding: 2rem;
+  font-size: 0.9rem;
+  color: #aaa;
+  border-top: 2px solid #00ffe0;
+}
